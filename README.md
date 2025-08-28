@@ -8,18 +8,18 @@ The purpose of this repo is to document the exploits, techniques, and thought pr
 
 ## 🚀 Levels Covered
 
--   ☐ Hello Ethernaut
--   ☐ Fallback
--   ☐ Fallout
--   ☐ Coin Flip
--   ☐ Telephone
--   ☐ Token
--   ☐ Delegation
--   ☐ Force
--   ☐ Vault
--   ☐ King
--   ☐ Re-entrancy
--   ☐ … (work in progress)
+-   Hello Ethernaut
+-   Fallback
+-   Fallout
+-   Coin Flip
+-   Telephone
+-   Token
+-   Delegation
+-   Force
+-   Vault
+-   King
+-   Re-entrancy
+-   … (work in progress)
 
 Each level includes: - Challenge contract (if provided)
 - Exploit contract (solution)
